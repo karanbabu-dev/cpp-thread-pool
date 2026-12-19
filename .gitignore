@@ -1,0 +1,35 @@
+# Build directories
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.so
+*.dylib
+*.lib
+*.dll
+
+# Executables
+*.exe
+*.out
+
+# Debug symbols
+*.dSYM/
+*.pdb
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
